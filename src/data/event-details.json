@@ -2097,7 +2097,7 @@
   {
     "id": 113,
     "eventNo": 180,
-    "title": "NGO Tammana Celebrates Diwali with ‘Light A Life’",
+    "title": "ASHIA - 18",
     "image": {
       "src": "/images/gallery/events/180.webp",
       "width": 733,
@@ -2122,6 +2122,67 @@
       "Website: www.tammana.org.in"
     ],
     "date": "2026-09-06",
+    "dateSource": "text"
+  },
+  {
+    "id": 114,
+    "eventNo": 181,
+    "title": "Little Treats, Big Smiles!",
+    "image": {
+      "src": "/images/gallery/events/181.webp",
+      "width": 733,
+      "height": 554
+    },
+    "body": [
+      "This Children's Day & World Kindness Day, Tammana in collaboration with McDonald's took the joy of giving door to door at Nagla Road, Zirakpur.",
+      "100 packs of French fries, along with juices and cookies, and countless smiles!",
+      "A simple initiative bringing members and their families together to share, connect and spread happiness through thoughtful gestures.",
+      "Event #181",
+      "Because kindness begins with little gestures."
+    ],
+    "date": "2026-11-13",
+    "dateSource": "text"
+  },
+  {
+    "id": 115,
+    "eventNo": 182,
+    "title": "BACK TO EARTH: A Grown-Up's Playdate",
+    "image": {
+      "src": "/images/gallery/events/182.webp",
+      "width": 733,
+      "height": 554
+    },
+    "body": [
+      "Revisiting childhood games, rediscovering the joy of creating, trading screens for green, and making time for the little things that once made us happy. We were #backtoearth & back to ourselves",
+      "No deadlines, no expectations, no grown-up agenda. Just play, creativity, nature and the freedom to be a child again.",
+      "EVENT 182 | BACK TO EARTH: A Grown-Up's Playdate",
+      "Because growing up shouldn't mean growing out of play.",
+      "Through this initiative, NGO Tammana continues its journey of meaningful community welfare work, bringing people together through social initiatives since 2008.",
+      "Shanti Kunj, Sector 16, Chandigarh."
+    ],
+    "date": "2026-11-15",
+    "dateSource": "text"
+  },
+  {
+    "id": 116,
+    "eventNo": 183,
+    "title": "NGO Tammana | Giving Where It Matters Most",
+    "image": {
+      "src": "/images/gallery/events/183.webp",
+      "width": 733,
+      "height": 554
+    },
+    "body": [
+      "Some needs are closer than we think. Where even the basics don't reach, a little support can make a real difference. Giving isn't always easy, but ensuring it reaches the right place matters most!",
+      "A sudden initiative made possible by a generous donor who came forward, helping us reach children in a slum community where we had noticed unmet basic needs during our earlier visits.",
+      "Children received study tables, which will serve not just as a space to study but also as a dining table in their tiny shelters, along with bags filled with stationery and essential supplies. The joy with which they accepted these everyday necessities said enough.",
+      "At Tammana, we bridge the gap between those who have and those who don't.",
+      "Every religion teaches us to share. Beyond religion, humanity gives us reason to do our bit. It may not always be easy, but doing the right thing matters.",
+      "Grateful to our donor and every volunteer who gave their precious time to make this happen.",
+      "9646072207",
+      "www.tammana.org.in"
+    ],
+    "date": "2026-11-20",
     "dateSource": "text"
   }
 ]
